@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+body{
+    font-family: 'Sora', sans-serif;
+    background-color: #FAFAF9;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 38px;
+    grid-row-gap: 0px;
+    margin-top: 9.5%;
+}
+
+.logo{
+    background-color: #F5C044;
+    border-radius: 50%;
+}
+
+.autre { 
+    grid-area: 1 / 1 / 2 / 2;
+    margin-left: 7%; 
+}
+
+h1{
+    font-size: 36px;
+
+}
+
+.para{
+    font-size: 20px;
+    color: #52525A;
+    line-height: 35px;
+}
+
+.checklist {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+
+}
+
+.checklist li {
+    padding-left: 30px; 
+    margin-bottom: 8px; 
+    background-image: url('resources/Done_ring_round_fill.svg');
+    background-repeat: no-repeat;
+    background-position: 0 50%;
+    background-size: 20px 20px; 
+    line-height: 1.5; 
+    font-size: 14px;
+    color: #52525A;
+}
+
+.card { 
+    grid-area: 1 / 2 / 2 / 3; 
+}
+
+.card1 {
+    background-color: white;
+    padding: 24px;
+    box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
+    width: 300px;
+    position: relative;
+    border-radius: 15px;
+    left: 30%;
+}
+
+.card2 {
+    background-color: white;
+    padding: 24px;
+    box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
+    width: 300px;    
+    border-radius: 15px;
+}
+
+.haut {
+    /* Le .haut est un conteneur vertical */
+    display: flex;
+    flex-direction: column; 
+}
+
+/* MODIFICATION CLÉ : Appliquer Flexbox au conteneur du logo et des étoiles */
+.mage {
+    display: flex; 
+    align-items: center; /* Centre verticalement le logo et les étoiles */
+    margin-bottom: 15px; /* Espace sous le logo/étoiles et le nom */
+}
+
+.bm {
+    display: none;
+}
+
+.bt {
+    display: none;
+}
+
+.logo-google {
+    height: 30px;
+    margin-right: 15px; /* Espace entre le logo et la première étoile */
+}
+
+/* Les images d'étoiles sont directement dans .mage, nous les ciblons donc ainsi */
+.mage img:not(.logo-google) {
+    width: 20px;
+    height: 20px;
+    margin-right: 2px;
+}
+
+.nom {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    margin-bottom: 15px;
+}
+
+.para {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #555;
+    margin: 0;
+}
+
+.para1 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+body{
+    margin:0;
+    width: 100%;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3%;
+    width: 100%;
+    }
+
+.autre{
+    margin-left: 20%;
+}
+
+.bd{
+    display: none;
+}
+
+.bm{
+    display: inline;
+}
+
+    .autre{
+        margin-left: -5%;
+    }
+}
+
+@media(max-width: 640px){
+    body{
+        margin:0;
+        width: 100%;
+    }
+    .parent{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin: 5% 0 0 0;
+    }
+    .autre{
+        margin-left: 04%;
+    }
+    .bd{
+        display: none;
+    }
+    .bt{
+        display: inline;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .card1, .card2{
+        position: static;
+        width: 570px;
+        margin-right: 0%;
+    }
+}
